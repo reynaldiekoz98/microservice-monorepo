@@ -1,4 +1,6 @@
-# microservice-monorepo (GitOps)
+# GitOps with ArgoCD and Kubernetes: Node.js Microservices Deployment Repo
+
+**Keywords:** gitops, argocd, kubernetes, k3d, k3s, microservices, continuous delivery, github container registry
 
 The deployment repo for three small Node.js services. It holds **only how they run** (Kubernetes manifests and the
 ArgoCD Application). The application code lives in three separate repos:
